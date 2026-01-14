@@ -1,0 +1,22 @@
+### USER REGISTER
+POST http://localhost:3001/api/auth/register
+Content-Type: application/json
+
+{
+    "username": "Ventix",
+    "email": "ventix@gmail.com",
+    "password":"ventix123",
+    "confirmPassword":"ventix123"
+}
+
+### LOGIN USER
+POST http://localhost:3001/api/auth/login
+Content-Type: application/json
+
+{
+   "email": "ventix@gmail.com",
+   "password":"ventix123"
+}
+
+### LOGOUT USER
+POST http://localhost:3001/api/auth/logout
